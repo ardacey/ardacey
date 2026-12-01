@@ -16,7 +16,7 @@ from xml.sax.saxutils import escape
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.dirname(os.path.dirname(HERE))
 USER = os.environ.get('LASTFM_USER', 'ardacey')
-W, H = 460, 52
+W, H = 400, 52
 PLACEHOLDER = '2a96cbd8b46e442fc41c2b86b821562f'
 FONT = "Inter, -apple-system, 'Segoe UI', Helvetica, Arial, 'Hiragino Sans', 'Noto Sans JP', 'Yu Gothic', sans-serif"
 MONO = "'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
@@ -106,8 +106,8 @@ def main():
         f.write(svg)
     readme = os.path.join(REPO, 'README.md')
     s = open(readme).read()
-    pill = (f'<p align="center">\n  <a href="https://www.last.fm/user/{USER}"><img src="assets/music.svg" '
-            'alt="Last played on Spotify, via Last.fm" /></a>\n</p>')
+    pill = (f'<a href="https://www.last.fm/user/{USER}"><img src="assets/music.svg" '
+            'alt="Last played on Spotify, via Last.fm" /></a>')
     s = re.sub(r'(<!-- MUSIC:START -->\n)(?:.*?\n)?(<!-- MUSIC:END -->)',
                lambda m: m.group(1) + pill + '\n' + m.group(2), s, flags=re.S)
     with open(readme, 'w') as f:

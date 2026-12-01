@@ -24,6 +24,7 @@ jobs:
         run: |
           pip install pillow==12.3.0 fonttools==4.67.0
           python .github/stats/generate.py
+          python .github/stats/hours.py
 
       - name: Push stats cards
         uses: EndBug/add-and-commit@v9

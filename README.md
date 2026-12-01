@@ -5,6 +5,14 @@
   </picture>
 </p>
 
+<p align="center">
+<!-- MUSIC:START -->
+<a href="https://www.last.fm/user/ardacey"><img src="assets/music.svg" alt="Last played on Spotify, via Last.fm" /></a>
+<!-- MUSIC:END -->
+  <a href="https://github.com/ardacey?tab=repositories"><img src="assets/now/building.svg" alt="What I'm building right now" /></a>
+  <img src="assets/now/weather.svg" alt="Weather in Ankara right now" />
+</p>
+
 Hi, I'm Arda. I graduated in Computer Engineering from Hacettepe and I'm now a backend developer at
 Technarts in Ankara, mostly Java and Spring Boot with RabbitMQ and Kafka.
 
@@ -34,12 +42,9 @@ things, fixing them, and learning along the way.
   <img src="assets/stats/activity.svg" alt="Contribution activity over the last 12 months" width="400" />
   <img src="assets/stats/languages.svg" alt="Most used languages in public repositories" width="400" />
 </p>
-
-<!-- MUSIC:START -->
 <p align="center">
-  <a href="https://www.last.fm/user/ardacey"><img src="assets/music.svg" alt="Last played on Spotify, via Last.fm" /></a>
+  <img src="assets/stats/hours.svg" alt="Commits by hour of day, Ankara time" width="804" />
 </p>
-<!-- MUSIC:END -->
 
 <p align="center">
   <a href="https://www.linkedin.com/in/arda-ceylan/">LinkedIn</a> · <a href="mailto:ac.ardaceylan@gmail.com">ac.ardaceylan@gmail.com</a>
