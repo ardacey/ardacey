@@ -97,7 +97,8 @@ def main():
         try:
             track = last_track()
         except Exception as e:  # keep the last song rather than breaking the README
-            print(f'Last.fm failed, leaving the pill unchanged: {e}', file=sys.stderr)
+            body = e.read().decode(errors='replace')[:300] if hasattr(e, 'read') else ''
+            print(f'Last.fm failed, leaving the pill unchanged: {e} {body}', file=sys.stderr)
             return
         if not track:
             print(f'No scrobbles yet for Last.fm user {USER!r}, nothing to show', file=sys.stderr)
