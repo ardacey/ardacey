@@ -35,3 +35,4 @@ jobs:
           message: "chore: update last played"
           add: "assets/music.svg assets/now/*.svg README.md"
           default_author: github_actions
+          pull: "--rebase --autostash"

@@ -32,3 +32,4 @@ jobs:
           message: "chore: update stats cards"
           add: "assets/stats/*.svg"
           default_author: github_actions
+          pull: "--rebase --autostash"
