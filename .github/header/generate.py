@@ -10,7 +10,7 @@ from svgtext import text_path, text_width  # noqa: E402
 
 NAME = 'Arda Ceylan'
 ROLE = 'software engineer'
-TAGS = ['mobile', 'AI agents', 'full-stack']
+TAGS = ['backend', 'mobile', 'ML']
 
 def build(mobile=False):
     W, H, PAD = (400, 190, 24) if mobile else (830, 180, 36)

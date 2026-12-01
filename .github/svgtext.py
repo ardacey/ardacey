@@ -8,6 +8,7 @@ from fontTools.pens.transformPen import TransformPen
 HERE = os.path.dirname(os.path.abspath(__file__))
 FONTS = {
     'light': os.path.join(HERE, 'fonts', 'InterDisplay-Light.otf'),
+    'semibold': os.path.join(HERE, 'fonts', 'InterDisplay-SemiBold.otf'),
     'mono': os.path.join(HERE, 'fonts', 'JetBrainsMono-Regular.ttf'),
 }
 _cache = {}

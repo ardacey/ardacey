@@ -1,32 +1,33 @@
 <p align="center">
   <picture>
     <source media="(max-width: 600px)" srcset="assets/header-mobile.svg" />
-    <img src="assets/header.svg" alt="Arda Ceylan, software engineer: mobile, AI agents, full-stack" width="100%" />
+    <img src="assets/header.svg" alt="Arda Ceylan, software engineer: backend, mobile, ML" width="100%" />
   </picture>
 </p>
 
-Hi, I'm Arda. Most of what I build is either a mobile app (React Native, Jetpack Compose) or the
-FastAPI backend behind one, and lately a lot of experiments with LLMs and agents: multimodal stuff,
-agent pipelines, things that turn one kind of media into another.
+Hi, I'm Arda. I graduated in Computer Engineering from Hacettepe and I'm now a backend developer at
+Technarts in Ankara, mostly Java and Spring Boot with RabbitMQ and Kafka.
 
-I like exploring new tools, breaking things, fixing them, and learning along the way.
+Before that I was mostly on mobile: React Native and FastAPI at Goaltech, and Android apps with Jetpack
+Compose. On the side I still build mobile apps and play with ML. I like exploring new tools, breaking
+things, fixing them, and learning along the way.
 
 ## Projects
 
 <p align="center">
-  <a href="https://github.com/ardacey/Lexo"><img src="assets/cards/lexo.svg" alt="Lexo: real-time multiplayer word game (React, FastAPI, WebSockets)" width="400" /></a>
-  <a href="https://github.com/ardacey/Audify"><img src="assets/cards/audify.svg" alt="Audify: agent-based AI app that turns images and videos into music (LangGraph, Streamlit)" width="400" /></a>
+  <a href="https://github.com/ardacey/Lexo"><img src="assets/cards/lexo.svg" alt="Lexo: real-time 1v1 word game (React Native, FastAPI, WebSockets, PostgreSQL)" width="400" /></a>
+  <a href="https://github.com/ardacey/Gait-Analysis-Site"><img src="assets/cards/gait-analysis.svg" alt="Gait Analysis: pose estimation and gait classification for rehab (React, PyTorch, ONNX Runtime, SLURM)" width="400" /></a>
 </p>
 <p align="center">
-  <a href="https://github.com/ardacey/Text-to-Music-Image"><img src="assets/cards/text-to-music.svg" alt="Text-to-Music-Image: generates music from text or visual prompts" width="400" /></a>
-  <a href="https://github.com/ardacey/Gait-Analysis-Site"><img src="assets/cards/gait-analysis.svg" alt="Gait Analysis Site: rehabilitation gait-analysis web app (React, TensorFlow.js, Supabase)" width="400" /></a>
+  <img src="assets/cards/ustasiyiz.svg" alt="Ustasiyiz: job planning and appointment app for tradespeople (Kotlin, Jetpack Compose, Firebase)" width="400" />
+  <a href="https://github.com/ardacey/Audify"><img src="assets/cards/audify.svg" alt="Audify: turns images and videos into music (LangGraph, Streamlit)" width="400" /></a>
 </p>
 
-## What I work with
+## Stack
 
 <p align="center">
-  <img src="assets/stack/stack-ai-backend.svg" alt="AI / ML: Python, LangGraph, LangChain, Streamlit. Backend: FastAPI, WebSockets, Firebase, Java" width="400" />
-  <img src="assets/stack/stack-mobile-web.svg" alt="Mobile: Kotlin, Jetpack Compose, React Native, Android. Web &amp; tools: React, TypeScript, JavaScript, Git" width="400" />
+  <img src="assets/stack/stack-backend.svg" alt="Backend: Java, Spring Boot, FastAPI, RabbitMQ, Kafka. Data: MongoDB, PostgreSQL, ClickHouse" width="400" />
+  <img src="assets/stack/stack-mobile-ml.svg" alt="Mobile: React Native, Kotlin, Jetpack Compose. ML and tools: PyTorch, LangGraph, Docker, TypeScript" width="400" />
 </p>
 
 <p align="center">
