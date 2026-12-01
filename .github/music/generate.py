@@ -106,7 +106,7 @@ def main():
         f.write(svg)
     readme = os.path.join(REPO, 'README.md')
     s = open(readme).read()
-    pill = (f'<p align="center">\n  <a href="https://www.last.fm/user/{USER}"><img src="assets/music.svg" '
+    pill = (f'<p>\n  <a href="https://www.last.fm/user/{USER}"><img src="assets/music.svg" '
             'alt="Last played on Spotify, via Last.fm" /></a>\n</p>')
     s = re.sub(r'(<!-- MUSIC:START -->\n)(?:.*?\n)?(<!-- MUSIC:END -->)',
                lambda m: m.group(1) + pill + '\n' + m.group(2), s, flags=re.S)
