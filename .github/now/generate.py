@@ -74,7 +74,7 @@ def building_svg(label, name):
              '@keyframes ping{0%{transform:scale(1);opacity:.7}70%,100%{transform:scale(3);opacity:0}}')
     icon = ('<circle class="ping" cx="26" cy="26" r="4" fill="#5ee7f2"/>'
             '<circle cx="26" cy="26" r="4" fill="#5ee7f2"/>')
-    return pill(200, label, escape(clip(pretty, 16)), icon, style)
+    return pill(215, label, escape(clip(pretty, 18)), icon, style)
 
 WEATHER = [  # (WMO codes, words, icon kind)
     ((0,), 'clear', 'clear'), ((1, 2), 'partly cloudy', 'partly'), ((3,), 'cloudy', 'cloud'),

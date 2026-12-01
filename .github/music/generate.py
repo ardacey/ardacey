@@ -16,13 +16,15 @@ from xml.sax.saxutils import escape
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.dirname(os.path.dirname(HERE))
 USER = os.environ.get('LASTFM_USER', 'ardacey')
-W, H = 400, 52
+W, H = 385, 52
 PLACEHOLDER = '2a96cbd8b46e442fc41c2b86b821562f'
 FONT = "Inter, -apple-system, 'Segoe UI', Helvetica, Arial, 'Hiragino Sans', 'Noto Sans JP', 'Yu Gothic', sans-serif"
 MONO = "'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
 
 def get(url, timeout=20):
-    with urllib.request.urlopen(url, timeout=timeout) as r:
+    # Last.fm rejects Python's default User-Agent
+    req = urllib.request.Request(url, headers={'User-Agent': 'github-profile-readme/1.0'})
+    with urllib.request.urlopen(req, timeout=timeout) as r:
         return r.read()
 
 def last_track():
