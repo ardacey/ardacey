@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="200" height="52" viewBox="0 0 200 52">
+<svg xmlns="http://www.w3.org/2000/svg" width="215" height="52" viewBox="0 0 215 52">
 <style>.ping{animation:ping 2.4s ease-out infinite;transform-box:fill-box;transform-origin:center}@keyframes ping{0%{transform:scale(1);opacity:.7}70%,100%{transform:scale(3);opacity:0}}</style>
-<rect x="0.5" y="0.5" width="199" height="51" rx="25.5" fill="#11131d" stroke="#2a2f45"/>
+<rect x="0.5" y="0.5" width="214" height="51" rx="25.5" fill="#11131d" stroke="#2a2f45"/>
 <circle class="ping" cx="26" cy="26" r="4" fill="#5ee7f2"/><circle cx="26" cy="26" r="4" fill="#5ee7f2"/>
 <text x="50" y="21" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#8b93b8">latest project</text>
-<text x="50" y="39" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#e6e9f5">Gait Analysis S…</text>
+<text x="50" y="39" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#e6e9f5">Gait Analysis Site</text>
 </svg>
