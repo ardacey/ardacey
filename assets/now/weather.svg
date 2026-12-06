@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="200" height="52" viewBox="0 0 200 52">
 <style>.spin{animation:spin 24s linear infinite;transform-box:fill-box;transform-origin:center}@keyframes spin{to{transform:rotate(360deg)}}.fall{animation:fall 1.6s linear infinite}@keyframes fall{0%{transform:translateY(-3px);opacity:0}30%{opacity:1}100%{transform:translateY(6px);opacity:0}}.drift{animation:drift 3s ease-in-out infinite alternate}@keyframes drift{to{transform:translateX(3px)}}.flash{animation:flash 3s infinite}@keyframes flash{0%,80%,100%{opacity:1}85%{opacity:.2}90%{opacity:1}93%{opacity:.3}}</style>
 <rect x="0.5" y="0.5" width="199" height="51" rx="25.5" fill="#11131d" stroke="#2a2f45"/>
-<path d="M17 31a5 5 0 0 1 1-9.9 7 7 0 0 1 13.4 1.4A4.3 4.3 0 0 1 35 31z" fill="#8b93b8"/>
+<g transform="translate(0 -4)"><path d="M17 31a5 5 0 0 1 1-9.9 7 7 0 0 1 13.4 1.4A4.3 4.3 0 0 1 35 31z" fill="#8b93b8"/></g><circle class="fall" style="animation-delay:0s" cx="20" cy="33" r="1.4" fill="#e6e9f5"/><circle class="fall" style="animation-delay:0.6s" cx="26" cy="33" r="1.4" fill="#e6e9f5"/><circle class="fall" style="animation-delay:1.2s" cx="32" cy="33" r="1.4" fill="#e6e9f5"/>
 <text x="50" y="21" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#8b93b8">ankara right now</text>
-<text x="50" y="39" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#e6e9f5">1°C<tspan fill="#8b93b8">  ·  cloudy</tspan></text>
+<text x="50" y="39" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#e6e9f5">1°C<tspan fill="#8b93b8">  ·  snow</tspan></text>
 </svg>
