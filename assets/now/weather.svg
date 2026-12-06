@@ -3,5 +3,5 @@
 <rect x="0.5" y="0.5" width="199" height="51" rx="25.5" fill="#11131d" stroke="#2a2f45"/>
 <path d="M17 31a5 5 0 0 1 1-9.9 7 7 0 0 1 13.4 1.4A4.3 4.3 0 0 1 35 31z" fill="#8b93b8"/>
 <text x="50" y="21" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#8b93b8">ankara right now</text>
-<text x="50" y="39" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#e6e9f5">1°C<tspan fill="#8b93b8">  ·  cloudy</tspan></text>
+<text x="50" y="39" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#e6e9f5">-1°C<tspan fill="#8b93b8">  ·  cloudy</tspan></text>
 </svg>
